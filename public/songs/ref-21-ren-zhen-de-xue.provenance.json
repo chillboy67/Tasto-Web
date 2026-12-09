@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "ref-21-ren-zhen-de-xue",
+  "title": "认真的雪",
+  "artist": "薛之谦",
+  "candidateListRef": "热门歌曲清单.md #21",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/ref-21-ren-zhen-de-xue.acceptance.md",
+  "scoreFile": "songs/scores/ref-21-ren-zhen-de-xue.score.json",
+  "rights": {
+    "sourceChannel": "authorized_project_download",
+    "basis": "由项目方通过正规渠道下载并置入工作区 scores/21-24_视频参考/21_认真的雪_薛之谦/eop_5775.eopm，经用户确认直接用于本模拟器内置曲库。",
+    "sourceFile": "scores/21-24_视频参考/21_认真的雪_薛之谦/eop_5775.eopm",
+    "format": "eopm"
+  },
+  "musicalSpec": {
+    "keySignature": "C major",
+    "timeSignature": "4/4",
+    "bpm": 72,
+    "totalMeasures": 35,
+    "noteCount": 536,
+    "restCount": 34,
+    "range": "C2-C6",
+    "leftHandUniquePitches": 12,
+    "rightHandUniquePitches": 10,
+    "plannedClips": [
+      {
+        "id": "ref-21-ren-zhen-de-xue-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "ref-21-ren-zhen-de-xue-highlight",
+        "title": "核心段落（第 12–27 小节）",
+        "startMeasure": 12,
+        "endMeasure": 27
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "winter",
+      "motif": "snow"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

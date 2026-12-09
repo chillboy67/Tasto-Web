@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "pop-08-yuan-yu-chou",
+  "title": "愿与愁",
+  "artist": "林俊杰",
+  "candidateListRef": "热门歌曲清单.md #8",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/pop-08-yuan-yu-chou.acceptance.md",
+  "scoreFile": "songs/scores/pop-08-yuan-yu-chou.score.json",
+  "rights": {
+    "sourceChannel": "authorized_project_download",
+    "basis": "由项目方通过正规渠道下载并置入工作区 scores/01-10_华语流行/08_愿与愁_林俊杰/eop_15295.eopm，经用户确认直接用于本模拟器内置曲库。",
+    "sourceFile": "scores/01-10_华语流行/08_愿与愁_林俊杰/eop_15295.eopm",
+    "format": "eopm"
+  },
+  "musicalSpec": {
+    "keySignature": "C major",
+    "timeSignature": "4/4",
+    "bpm": 72,
+    "totalMeasures": 70,
+    "noteCount": 1269,
+    "restCount": 54,
+    "range": "E1-G5",
+    "leftHandUniquePitches": 23,
+    "rightHandUniquePitches": 19,
+    "plannedClips": [
+      {
+        "id": "pop-08-yuan-yu-chou-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "pop-08-yuan-yu-chou-highlight",
+        "title": "核心段落（第 24–39 小节）",
+        "startMeasure": 24,
+        "endMeasure": 39
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "ink",
+      "motif": "mist"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "acg-13-evergreen",
+  "title": "エバーグリーン",
+  "artist": "Official髭男dism",
+  "candidateListRef": "热门歌曲清单.md #13",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/acg-13-evergreen.acceptance.md",
+  "scoreFile": "songs/scores/acg-13-evergreen.score.json",
+  "rights": {
+    "sourceChannel": "authorized_video_key_transcription",
+    "basis": "工作区已保存 シータピアノ 公开滚动谱/下落音符视频 sheet720_ClGhCcQKPkA.mp4。按画面可见蓝/绿下落块命中线逐帧提取 MIDI 事件，并剔除邻键串色；不猜测未点亮的音符。",
+    "sourceFile": "scores/11-15_日韩与ACG/13_エバーグリーン_Official髭男dism/sheet720_ClGhCcQKPkA.mp4",
+    "format": "falling_note_hitline"
+  },
+  "musicalSpec": {
+    "keySignature": "C major",
+    "timeSignature": "4/4",
+    "bpm": 161,
+    "totalMeasures": 229,
+    "noteCount": 3419,
+    "restCount": 1553,
+    "range": "C1-G7",
+    "leftHandUniquePitches": 36,
+    "rightHandUniquePitches": 38,
+    "plannedClips": [
+      {
+        "id": "acg-13-evergreen-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "acg-13-evergreen-highlight",
+        "title": "核心段落（第 41–56 小节）",
+        "startMeasure": 41,
+        "endMeasure": 56
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "forest",
+      "motif": "horizon"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

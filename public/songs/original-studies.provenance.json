@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "collectionId": "original-theme-studies",
+  "title": "六大曲风原创钢琴主题练习小品",
+  "rights": {
+    "status": "original",
+    "author": "Piano Simulator Project",
+    "license": "Project Original Content（本项目原创练习小品，无第三方版权负担）"
+  },
+  "contentStatus": "published",
+  "studies": [
+    {
+      "id": "study-night-cruise",
+      "title": "夜航微光",
+      "mood": "night",
+      "motif": "stars",
+      "key": "A minor",
+      "meter": "4/4",
+      "bpm": 78,
+      "measures": 4
+    },
+    {
+      "id": "study-rain-window",
+      "title": "窗畔细雨",
+      "mood": "rain",
+      "motif": "rain",
+      "key": "D minor",
+      "meter": "3/4",
+      "bpm": 68,
+      "measures": 4
+    },
+    {
+      "id": "study-warm-lamp",
+      "title": "暖灯民谣",
+      "mood": "warm",
+      "motif": "bokeh",
+      "key": "G major",
+      "meter": "4/4",
+      "bpm": 84,
+      "measures": 4
+    },
+    {
+      "id": "study-forest-breeze",
+      "title": "林间微风",
+      "mood": "forest",
+      "motif": "bokeh",
+      "key": "F major",
+      "meter": "6/8",
+      "bpm": 92,
+      "measures": 4
+    },
+    {
+      "id": "study-dawn-horizon",
+      "title": "晨曦渐明",
+      "mood": "dawn",
+      "motif": "horizon",
+      "key": "D major",
+      "meter": "4/4",
+      "bpm": 80,
+      "measures": 4
+    }
+  ],
+  "recordedAt": "2026-12-08"
+}

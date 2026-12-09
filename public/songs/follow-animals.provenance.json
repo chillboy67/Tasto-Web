@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "follow-animals",
+  "title": "Animals",
+  "artist": "Maroon 5",
+  "candidateListRef": "音乐文件夹跟练工程：Animals 钢琴跟练",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/follow-animals.acceptance.md",
+  "scoreFile": "songs/scores/follow-animals.score.json",
+  "rights": {
+    "sourceChannel": "follow_project_events",
+    "basis": "来自工作区钢琴跟练工程 MIDI 全曲逐音事件。",
+    "sourceFile": "Animals 钢琴跟练/工程配置/events-midi-full.json",
+    "format": "follow_events_json"
+  },
+  "musicalSpec": {
+    "keySignature": "G major",
+    "timeSignature": "4/4",
+    "bpm": 95,
+    "totalMeasures": 16,
+    "noteCount": 259,
+    "restCount": 98,
+    "range": "D1–D5",
+    "leftHandUniquePitches": 13,
+    "rightHandUniquePitches": 10,
+    "plannedClips": [
+      {
+        "id": "follow-animals-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "follow-animals-highlight",
+        "title": "核心段落（第 5–16 小节）",
+        "startMeasure": 5,
+        "endMeasure": 16
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "velvet",
+      "motif": "velvet"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "follow-back-seat",
+  "title": "BACK SEAT",
+  "artist": "JYJ",
+  "candidateListRef": "音乐文件夹跟练工程：BACK SEAT 钢琴跟练",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/follow-back-seat.acceptance.md",
+  "scoreFile": "songs/scores/follow-back-seat.score.json",
+  "rights": {
+    "sourceChannel": "follow_project_events",
+    "basis": "来自工作区钢琴跟练工程重制版已核验逐音事件。",
+    "sourceFile": "BACK SEAT 钢琴跟练/重制-20261201/events.json",
+    "format": "follow_events_json"
+  },
+  "musicalSpec": {
+    "keySignature": "C major",
+    "timeSignature": "4/4",
+    "bpm": 72,
+    "totalMeasures": 10,
+    "noteCount": 121,
+    "restCount": 3,
+    "range": "Eb3–Ab5",
+    "leftHandUniquePitches": 5,
+    "rightHandUniquePitches": 8,
+    "plannedClips": [
+      {
+        "id": "follow-back-seat-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "follow-back-seat-highlight",
+        "title": "核心段落（第 3–10 小节）",
+        "startMeasure": 3,
+        "endMeasure": 10
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "velvet",
+      "motif": "velvet"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

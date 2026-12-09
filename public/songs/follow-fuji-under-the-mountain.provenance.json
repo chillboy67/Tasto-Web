@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "follow-fuji-under-the-mountain",
+  "title": "富士山下",
+  "artist": "陈奕迅",
+  "candidateListRef": "音乐文件夹跟练工程：富士山下-素材探索",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/follow-fuji-under-the-mountain.acceptance.md",
+  "scoreFile": "songs/scores/follow-fuji-under-the-mountain.score.json",
+  "rights": {
+    "sourceChannel": "follow_project_full_score",
+    "basis": "来自即琴公开完整谱（Lopeare 编曲，99%还原度，F 大调，5 页，107 小节）结构化音符提取的完整双手谱。",
+    "sourceFile": "scores/follow-full/fuji_heoyfjwx.json",
+    "format": "structured_full_score"
+  },
+  "musicalSpec": {
+    "keySignature": "F major",
+    "timeSignature": "4/4",
+    "bpm": 100,
+    "totalMeasures": 107,
+    "noteCount": 1684,
+    "restCount": 288,
+    "range": "F1–F7",
+    "leftHandUniquePitches": 33,
+    "rightHandUniquePitches": 32,
+    "plannedClips": [
+      {
+        "id": "follow-fuji-under-the-mountain-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "follow-fuji-under-the-mountain-highlight",
+        "title": "核心段落（第 35–50 小节）",
+        "startMeasure": 35,
+        "endMeasure": 50
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "winter",
+      "motif": "snow"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-10"
+}

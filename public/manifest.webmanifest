@@ -1,0 +1,17 @@
+{
+  "name": "Tasto · 钢琴弹奏与双谱跟练",
+  "short_name": "Tasto",
+  "description": "离线优先的桌面钢琴弹奏与简谱、五线谱跟练软件",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#16181C",
+  "theme_color": "#16181C",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

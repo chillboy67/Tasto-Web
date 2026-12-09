@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "follow-how-long",
+  "title": "How Long",
+  "artist": "Charlie Puth",
+  "candidateListRef": "音乐文件夹跟练工程：How Long 钢琴跟练",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/follow-how-long.acceptance.md",
+  "scoreFile": "songs/scores/follow-how-long.score.json",
+  "rights": {
+    "sourceChannel": "follow_project_full_score",
+    "basis": "按人人钢琴 EOP-8624 公开双手简谱（3 页）与五线谱（3 页）逐小节转写，并按 D.S. al Fine 展开为 120 小节完整双手谱。",
+    "sourceFile": "How Long 钢琴跟练/素材/eop-8624/0008624-w-b-1.png",
+    "format": "staff_transcription"
+  },
+  "musicalSpec": {
+    "keySignature": "E major",
+    "timeSignature": "4/4",
+    "bpm": 220,
+    "totalMeasures": 120,
+    "noteCount": 584,
+    "restCount": 46,
+    "range": "F#2–C#6",
+    "leftHandUniquePitches": 11,
+    "rightHandUniquePitches": 15,
+    "plannedClips": [
+      {
+        "id": "follow-how-long-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "follow-how-long-highlight",
+        "title": "核心段落（第 25–40 小节）",
+        "startMeasure": 25,
+        "endMeasure": 40
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "velvet",
+      "motif": "bokeh"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-10"
+}

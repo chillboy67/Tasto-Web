@@ -1,0 +1,30 @@
+# 依赖与构建产物
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# 桌面安装包与打包输出（体积大，改由 GitHub Releases 发布）
+release/
+
+# 演示视频与截图素材（体积大，仅作为 Release 附件分发，不入库）
+video/
+shots/
+pic/
+.screenshots/
+.trae-html-share-packages/
+
+# 本地环境变量与凭据（曲库根地址通过环境变量或设置页配置）
+.env
+.env.*
+!.env.example
+
+# 系统与编辑器
+.DS_Store
+*.log
+.vscode/
+.trae/
+
+# 谱面原始素材：仅保留仓库根 scores/ 下已发布的 *.score.json 与 catalog.json。
+# 各子目录是制谱用的原始下载（PDF/MIDI/参考视频等，含未获分发的版权材料），不入库。
+scores/*/

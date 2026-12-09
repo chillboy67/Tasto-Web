@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "follow-always-with-me",
+  "title": "Always with Me",
+  "artist": "久石让",
+  "candidateListRef": "音乐文件夹跟练工程：Always with Me 钢琴跟练",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/follow-always-with-me.acceptance.md",
+  "scoreFile": "songs/scores/follow-always-with-me.score.json",
+  "rights": {
+    "sourceChannel": "follow_project_events",
+    "basis": "来自工作区 Always with Me 最新构建输出 ready/events.json 的逐音事件（6/8，28 小节）。",
+    "sourceFile": "Always with Me 钢琴跟练/制作工具/构建输出-20261209-m22-m26-m28/ready/events.json",
+    "format": "follow_events_json"
+  },
+  "musicalSpec": {
+    "keySignature": "F major",
+    "timeSignature": "6/8",
+    "bpm": 64.5,
+    "totalMeasures": 28,
+    "noteCount": 398,
+    "restCount": 154,
+    "range": "F2–C6",
+    "leftHandUniquePitches": 12,
+    "rightHandUniquePitches": 16,
+    "plannedClips": [
+      {
+        "id": "follow-always-with-me-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "follow-always-with-me-highlight",
+        "title": "核心段落（第 9–24 小节）",
+        "startMeasure": 9,
+        "endMeasure": 24
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "forest",
+      "motif": "bokeh"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

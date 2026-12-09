@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "study-night-cruise",
+  "title": "夜航微光",
+  "collectionRef": "songs/original-studies.provenance.json",
+  "acceptanceRecordFile": "songs/study-night-cruise.acceptance.md",
+  "contentStatus": "published",
+  "rights": {
+    "composition": {
+      "status": "original",
+      "author": "Piano Simulator Project",
+      "license": "Project Original Content（本项目原创练习小品，允许随本应用分发，无第三方版权负担）"
+    }
+  },
+  "musicalSpec": {
+    "keySignature": "A minor",
+    "timeSignature": "4/4",
+    "bpm": 78,
+    "totalMeasures": 4,
+    "range": "E2–E5",
+    "plannedClips": [
+      {
+        "id": "study-night-cruise-opening",
+        "title": "前奏乐句（第 1–2 小节）",
+        "startMeasure": 1,
+        "endMeasure": 2
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "night",
+      "motif": "stars"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "splitHandKeymapChecked": true,
+    "vexflowCompleteChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-08"
+}

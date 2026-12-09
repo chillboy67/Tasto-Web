@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "follow-night-cruise-keys",
+  "title": "夜间巡航",
+  "artist": "原创跟练片段",
+  "candidateListRef": "音乐文件夹跟练工程：夜间巡航",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/follow-night-cruise-keys.acceptance.md",
+  "scoreFile": "songs/scores/follow-night-cruise-keys.score.json",
+  "rights": {
+    "sourceChannel": "follow_project_events",
+    "basis": "来自工作区夜间巡航按键时点 JSON 的逐音事件（与内置小品「夜航微光」不是同一份谱）。",
+    "sourceFile": "夜间巡航/夜间巡航-按键时点.json",
+    "format": "follow_events_json"
+  },
+  "musicalSpec": {
+    "keySignature": "C major",
+    "timeSignature": "4/4",
+    "bpm": 78,
+    "totalMeasures": 8,
+    "noteCount": 212,
+    "restCount": 62,
+    "range": "C2–B4",
+    "leftHandUniquePitches": 6,
+    "rightHandUniquePitches": 6,
+    "plannedClips": [
+      {
+        "id": "follow-night-cruise-keys-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "follow-night-cruise-keys-highlight",
+        "title": "核心段落（第 2–8 小节）",
+        "startMeasure": 2,
+        "endMeasure": 8
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "night",
+      "motif": "stars"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

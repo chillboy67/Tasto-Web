@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "acg-14-toki-ga-tomatta-hi",
+  "title": "時が止まった日",
+  "artist": "幾田りら",
+  "candidateListRef": "热门歌曲清单.md #14",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/acg-14-toki-ga-tomatta-hi.acceptance.md",
+  "scoreFile": "songs/scores/acg-14-toki-ga-tomatta-hi.score.json",
+  "rights": {
+    "sourceChannel": "authorized_video_key_transcription",
+    "basis": "工作区已保存 LUNIS SOUNDS 公开 Synthesia 教程视频 tutorial_5TIOnQhIqFA.mp4。按可见黄/品红下落键位与点亮琴键逐帧提取左右手 MIDI 事件，不猜测未点亮的音符。",
+    "sourceFile": "scores/11-15_日韩与ACG/14_時が止まった日_幾田りら/tutorial_5TIOnQhIqFA.mp4",
+    "format": "synthesia_key_lights"
+  },
+  "musicalSpec": {
+    "keySignature": "C major",
+    "timeSignature": "4/4",
+    "bpm": 90,
+    "totalMeasures": 91,
+    "noteCount": 1470,
+    "restCount": 354,
+    "range": "D1-F6",
+    "leftHandUniquePitches": 39,
+    "rightHandUniquePitches": 28,
+    "plannedClips": [
+      {
+        "id": "acg-14-toki-ga-tomatta-hi-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "acg-14-toki-ga-tomatta-hi-highlight",
+        "title": "核心段落（第 33–48 小节）",
+        "startMeasure": 33,
+        "endMeasure": 48
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "rain",
+      "motif": "rain"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

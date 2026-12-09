@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "follow-breathing-pain",
+  "title": "会呼吸的痛",
+  "artist": "梁静茹",
+  "candidateListRef": "音乐文件夹跟练工程：会呼吸的痛 钢琴跟练",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/follow-breathing-pain.acceptance.md",
+  "scoreFile": "songs/scores/follow-breathing-pain.score.json",
+  "rights": {
+    "sourceChannel": "follow_project_full_score",
+    "basis": "来自即琴公开完整谱（Wybrooke Yetren 编曲，G 大调，4 页，125 小节）结构化音符提取的完整双手谱。",
+    "sourceFile": "scores/follow-full/breathing_pain_1ldkhwnrz.json",
+    "format": "structured_full_score"
+  },
+  "musicalSpec": {
+    "keySignature": "G major",
+    "timeSignature": "4/4",
+    "bpm": 120,
+    "totalMeasures": 125,
+    "noteCount": 1399,
+    "restCount": 281,
+    "range": "A1–C6",
+    "leftHandUniquePitches": 29,
+    "rightHandUniquePitches": 18,
+    "plannedClips": [
+      {
+        "id": "follow-breathing-pain-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "follow-breathing-pain-highlight",
+        "title": "核心段落（第 33–47 小节）",
+        "startMeasure": 33,
+        "endMeasure": 47
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "rain",
+      "motif": "rain"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-10"
+}

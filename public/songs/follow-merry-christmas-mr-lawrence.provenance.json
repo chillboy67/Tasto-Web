@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "follow-merry-christmas-mr-lawrence",
+  "title": "圣诞快乐，劳伦斯先生",
+  "artist": "坂本龍一",
+  "candidateListRef": "音乐文件夹跟练工程：Merry Christmas Mr Lawrence 钢琴跟练",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/follow-merry-christmas-mr-lawrence.acceptance.md",
+  "scoreFile": "songs/scores/follow-merry-christmas-mr-lawrence.score.json",
+  "rights": {
+    "sourceChannel": "follow_project_events",
+    "basis": "来自工作区钢琴跟练工程成片制作 ready-v2 已核验逐音事件。",
+    "sourceFile": "Merry Christmas Mr Lawrence 钢琴跟练/成片制作/ready-v2/events.json",
+    "format": "follow_events_json"
+  },
+  "musicalSpec": {
+    "keySignature": "Db major",
+    "timeSignature": "4/4",
+    "bpm": 120,
+    "totalMeasures": 16,
+    "noteCount": 257,
+    "restCount": 24,
+    "range": "Gb3–C7",
+    "leftHandUniquePitches": 17,
+    "rightHandUniquePitches": 14,
+    "plannedClips": [
+      {
+        "id": "follow-merry-christmas-mr-lawrence-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "follow-merry-christmas-mr-lawrence-highlight",
+        "title": "核心段落（第 5–16 小节）",
+        "startMeasure": 5,
+        "endMeasure": 16
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "winter",
+      "motif": "snow"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

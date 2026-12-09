@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "pop-05-fa-ru-xue",
+  "title": "发如雪",
+  "artist": "周杰伦",
+  "candidateListRef": "热门歌曲清单.md #5",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/pop-05-fa-ru-xue.acceptance.md",
+  "scoreFile": "songs/scores/pop-05-fa-ru-xue.score.json",
+  "rights": {
+    "sourceChannel": "authorized_project_download",
+    "basis": "由项目方通过正规渠道下载并置入工作区 scores/01-10_华语流行/05_发如雪_周杰伦/原版298/eop_298.eopm，经用户确认直接用于本模拟器内置曲库。",
+    "sourceFile": "scores/01-10_华语流行/05_发如雪_周杰伦/原版298/eop_298.eopm",
+    "format": "eopm"
+  },
+  "musicalSpec": {
+    "keySignature": "C major",
+    "timeSignature": "4/4",
+    "bpm": 56,
+    "totalMeasures": 44,
+    "noteCount": 765,
+    "restCount": 1,
+    "range": "C2-E6",
+    "leftHandUniquePitches": 18,
+    "rightHandUniquePitches": 17,
+    "plannedClips": [
+      {
+        "id": "pop-05-fa-ru-xue-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "pop-05-fa-ru-xue-highlight",
+        "title": "核心段落（第 15–30 小节）",
+        "startMeasure": 15,
+        "endMeasure": 30
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "ink",
+      "motif": "mist"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

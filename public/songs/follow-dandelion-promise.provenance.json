@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "follow-dandelion-promise",
+  "title": "蒲公英的约定",
+  "artist": "周杰伦",
+  "candidateListRef": "音乐文件夹跟练工程：蒲公英的约定 钢琴跟练",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/follow-dandelion-promise.acceptance.md",
+  "scoreFile": "songs/scores/follow-dandelion-promise.score.json",
+  "rights": {
+    "sourceChannel": "follow_project_full_score",
+    "basis": "来自工作区已保存公开双手钢琴 MIDI（4/4、♩=66，约 69 小节），按左右手分轨导入完整谱。",
+    "sourceFile": "蒲公英的约定 钢琴跟练/来源/公开MIDI/蒲公英的约定.mid",
+    "format": "structured_full_score"
+  },
+  "musicalSpec": {
+    "keySignature": "C major",
+    "timeSignature": "4/4",
+    "bpm": 66,
+    "totalMeasures": 69,
+    "noteCount": 1191,
+    "restCount": 479,
+    "range": "F1–A5",
+    "leftHandUniquePitches": 31,
+    "rightHandUniquePitches": 22,
+    "plannedClips": [
+      {
+        "id": "follow-dandelion-promise-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "follow-dandelion-promise-highlight",
+        "title": "核心段落（第 23–38 小节）",
+        "startMeasure": 23,
+        "endMeasure": 38
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "amber",
+      "motif": "horizon"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

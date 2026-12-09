@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "west-20-time-machine",
+  "title": "time machine (feat. aren park)",
+  "artist": "mj apanay / aren park",
+  "candidateListRef": "热门歌曲清单.md #20",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/west-20-time-machine.acceptance.md",
+  "scoreFile": "songs/scores/west-20-time-machine.score.json",
+  "rights": {
+    "sourceChannel": "authorized_project_download",
+    "basis": "由项目方通过正规渠道下载并置入工作区 scores/16-20_欧美流行/20_time_machine_mj_apanay/eop_20101.eopm，经用户确认直接用于本模拟器内置曲库。",
+    "sourceFile": "scores/16-20_欧美流行/20_time_machine_mj_apanay/eop_20101.eopm",
+    "format": "eopm"
+  },
+  "musicalSpec": {
+    "keySignature": "C major",
+    "timeSignature": "6/8",
+    "bpm": 60,
+    "totalMeasures": 74,
+    "noteCount": 1052,
+    "restCount": 80,
+    "range": "C3-A6",
+    "leftHandUniquePitches": 19,
+    "rightHandUniquePitches": 12,
+    "plannedClips": [
+      {
+        "id": "west-20-time-machine-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "west-20-time-machine-highlight",
+        "title": "核心段落（第 25–40 小节）",
+        "startMeasure": 25,
+        "endMeasure": 40
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "night",
+      "motif": "stars"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

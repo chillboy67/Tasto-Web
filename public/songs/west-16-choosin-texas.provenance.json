@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "west-16-choosin-texas",
+  "title": "Choosin’ Texas",
+  "artist": "Ella Langley",
+  "candidateListRef": "热门歌曲清单.md #16",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/west-16-choosin-texas.acceptance.md",
+  "scoreFile": "songs/scores/west-16-choosin-texas.score.json",
+  "rights": {
+    "sourceChannel": "authorized_project_download",
+    "basis": "由项目方通过正规渠道下载并置入工作区 scores/16-20_欧美流行/16_Choosin_Texas_Ella_Langley/eop_20049.eopm，经用户确认直接用于本模拟器内置曲库。",
+    "sourceFile": "scores/16-20_欧美流行/16_Choosin_Texas_Ella_Langley/eop_20049.eopm",
+    "format": "eopm"
+  },
+  "musicalSpec": {
+    "keySignature": "C major",
+    "timeSignature": "2/4",
+    "bpm": 110,
+    "totalMeasures": 93,
+    "noteCount": 1093,
+    "restCount": 145,
+    "range": "F1-C5",
+    "leftHandUniquePitches": 10,
+    "rightHandUniquePitches": 13,
+    "plannedClips": [
+      {
+        "id": "west-16-choosin-texas-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "west-16-choosin-texas-highlight",
+        "title": "核心段落（第 32–47 小节）",
+        "startMeasure": 32,
+        "endMeasure": 47
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "amber",
+      "motif": "horizon"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

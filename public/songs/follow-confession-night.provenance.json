@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "follow-confession-night",
+  "title": "告白之夜",
+  "artist": "Ayasa",
+  "candidateListRef": "音乐文件夹跟练工程：告白之夜 钢琴跟练",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/follow-confession-night.acceptance.md",
+  "scoreFile": "songs/scores/follow-confession-night.score.json",
+  "rights": {
+    "sourceChannel": "follow_project_full_score",
+    "basis": "来自即琴公开完整谱（Whitle 编曲，D 大调，4 页，83 小节）结构化音符提取的完整双手谱。",
+    "sourceFile": "scores/follow-full/confession_night_vbne7zp3.json",
+    "format": "structured_full_score"
+  },
+  "musicalSpec": {
+    "keySignature": "D major",
+    "timeSignature": "4/4",
+    "bpm": 69,
+    "totalMeasures": 83,
+    "noteCount": 1606,
+    "restCount": 105,
+    "range": "F1–D7",
+    "leftHandUniquePitches": 36,
+    "rightHandUniquePitches": 38,
+    "plannedClips": [
+      {
+        "id": "follow-confession-night-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "follow-confession-night-highlight",
+        "title": "核心段落（第 27–42 小节）",
+        "startMeasure": 27,
+        "endMeasure": 42
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "night",
+      "motif": "stars"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-10"
+}

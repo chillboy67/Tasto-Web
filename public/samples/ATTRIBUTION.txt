@@ -1,0 +1,13 @@
+Salamander Grand Piano — Yamaha C5
+Original piano recordings by Alexander Holm (axeldenstore).
+License: Creative Commons Attribution 3.0 Unported (CC BY 3.0).
+https://creativecommons.org/licenses/by/3.0/
+Full license: LICENSE-CC-BY-3.0.txt (in this directory).
+
+Source recordings and instrument details:
+https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html#SalamanderGrandPiano
+MP3 distribution and upstream attribution:
+https://github.com/Tonejs/audio/tree/master/salamander
+https://github.com/Tonejs/audio/blob/master/salamander/README
+
+This application redistributes 30 MP3 samples from the Tonejs/audio Salamander collection, A0 to C8, unmodified from that distribution. Pitch interpolation, volume and release envelopes are applied during playback.

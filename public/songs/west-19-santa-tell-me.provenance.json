@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "west-19-santa-tell-me",
+  "title": "Santa Tell Me",
+  "artist": "Ariana Grande",
+  "candidateListRef": "热门歌曲清单.md #19",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/west-19-santa-tell-me.acceptance.md",
+  "scoreFile": "songs/scores/west-19-santa-tell-me.score.json",
+  "rights": {
+    "sourceChannel": "authorized_project_download",
+    "basis": "由项目方通过正规渠道下载并置入工作区 scores/16-20_欧美流行/19_Santa_Tell_Me_Ariana_Grande/eop_5247.eopm，经用户确认直接用于本模拟器内置曲库。",
+    "sourceFile": "scores/16-20_欧美流行/19_Santa_Tell_Me_Ariana_Grande/eop_5247.eopm",
+    "format": "eopm"
+  },
+  "musicalSpec": {
+    "keySignature": "C major",
+    "timeSignature": "4/4",
+    "bpm": 96,
+    "totalMeasures": 81,
+    "noteCount": 915,
+    "restCount": 128,
+    "range": "F1-G5",
+    "leftHandUniquePitches": 18,
+    "rightHandUniquePitches": 16,
+    "plannedClips": [
+      {
+        "id": "west-19-santa-tell-me-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "west-19-santa-tell-me-highlight",
+        "title": "核心段落（第 28–43 小节）",
+        "startMeasure": 28,
+        "endMeasure": 43
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "winter",
+      "motif": "snow"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

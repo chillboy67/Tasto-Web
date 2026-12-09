@@ -1,0 +1,85 @@
+@font-face {
+  font-family: 'Academico Local';
+  src: url('/fonts/Academico-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Academico Local';
+  src: url('/fonts/Academico-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Bravura Local';
+  src: url('/fonts/Bravura.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Academico Local', sans-serif;
+  color-scheme: dark;
+  /* 默认对齐 minimal 主题令牌，运行时由 applyThemeToDocument 实时同步十套曲风主题变量 */
+  --bg-top: #16181C;
+  --bg-mid: #212429;
+  --bg-bottom: #2E3239;
+  --surface: #1C1F24;
+  --surface-muted: #252930;
+  --surface-hover: #30353D;
+  --text-primary: #F3F4F6;
+  --text-secondary: #C8CDD5;
+  --text-faint: #B8BEC8;
+  --border: #3A4048;
+  --border-strong: #545C66;
+  --accent: #DFD9C9;
+  --accent-hover: #ECE7DA;
+  --on-accent: #17191D;
+  --accent-soft: #2E3239;
+  --left-hand: #BAC2CE;
+  --right-hand: #E4DFCA;
+  --left-note: #B2BAC6;
+  --right-note: #DDD8C4;
+  --on-note: #17191D;
+  --key-pressed: #E9E4D4;
+  --on-key-pressed: #16181B;
+  --correct: #92C5A8;
+  --wrong: #E09797;
+  --focus-ring: #E6E1D3;
+  --gold: #DFC793;
+  --gold-soft: #39362C;
+  --roll-top: #191B20;
+  --roll-bottom: #24282F;
+  --roll-line: #DFD9C918;
+  --sheet: #202328;
+  --sheet-active: #2A2E35;
+  --sheet-ink: #E8EAEE;
+  --shadow: 0 14px 44px #0000002e, 0 1px 3px #00000024;
+  --instrument-shadow: 0 5px 18px #00000038;
+  --metronome-bg: #262A30;
+  --metronome-ink: #CFD4DC;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; min-height: 100vh; width: 100%; }
+body {
+  background: var(--bg-top);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 200ms ease, color 200ms ease;
+}
+button, input, select { font: inherit; }
+button, select, summary { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+button:disabled { opacity: .45; cursor: default; }
+:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 3px; }
+::selection { background: var(--accent-soft); color: var(--text-primary); }
+
+@media (prefers-reduced-motion: reduce) {
+  body { transition: none; }
+}

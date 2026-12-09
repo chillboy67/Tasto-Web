@@ -1,0 +1,32 @@
+appId: com.tasto.piano.desktop
+productName: Tasto
+copyright: Copyright © 2026 Tasto Contributors
+asar: true
+directories:
+  output: release
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+  - "!dist/**/*.map"
+mac:
+  category: public.app-category.music
+  target:
+    - dir
+  identity: null
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+linux:
+  category: AudioVideo
+  target:
+    - AppImage

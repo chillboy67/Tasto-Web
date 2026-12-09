@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "classical-29-moonlight-sonata",
+  "title": "月光奏鸣曲第一乐章，Op.27 No.2",
+  "originalTitle": "Piano Sonata No. 14 in C-sharp minor, Op. 27, No. 2 — I. Adagio sostenuto",
+  "artist": "Ludwig van Beethoven（贝多芬）",
+  "candidateListRef": "热门歌曲清单.md #29",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/classical-29-moonlight-sonata.acceptance.md",
+  "scoreFile": "songs/scores/classical-29-moonlight-sonata.score.json",
+  "rights": {
+    "sourceChannel": "authorized_project_download",
+    "basis": "由项目方通过正规渠道下载并置入工作区 scores/25-30_古典与纯音乐/29_月光奏鸣曲第一乐章_贝多芬/29_月光奏鸣曲第一乐章_贝多芬.mid，经用户确认直接用于本模拟器内置曲库。",
+    "sourceFile": "scores/25-30_古典与纯音乐/29_月光奏鸣曲第一乐章_贝多芬/29_月光奏鸣曲第一乐章_贝多芬.mid",
+    "format": "mid"
+  },
+  "musicalSpec": {
+    "keySignature": "C# minor",
+    "timeSignature": "12/8",
+    "bpm": 68,
+    "totalMeasures": 69,
+    "noteCount": 1144,
+    "restCount": 120,
+    "range": "F1-D♯6",
+    "leftHandUniquePitches": 31,
+    "rightHandUniquePitches": 38,
+    "plannedClips": [
+      {
+        "id": "classical-29-moonlight-sonata-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "classical-29-moonlight-sonata-highlight",
+        "title": "核心段落（第 24–39 小节）",
+        "startMeasure": 24,
+        "endMeasure": 39
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "night",
+      "motif": "stars"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

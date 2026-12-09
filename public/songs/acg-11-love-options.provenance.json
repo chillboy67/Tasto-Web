@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "acg-11-love-options",
+  "title": "Love Options",
+  "artist": "BESTie",
+  "candidateListRef": "热门歌曲清单.md #11",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/acg-11-love-options.acceptance.md",
+  "scoreFile": "songs/scores/acg-11-love-options.score.json",
+  "rights": {
+    "sourceChannel": "authorized_video_key_transcription",
+    "basis": "工作区已保存 MosicA 公开滚动谱视频 sheet720_jNyzrn9iEdQ.webm。按可见按下象牙键/黑键亮度逐帧提取 MIDI 事件，剔除邻键串色；不猜测未点亮的音符。谱面标记 ♩=123。",
+    "sourceFile": "scores/11-15_日韩与ACG/11_Love_Options_BESTie/sheet720_jNyzrn9iEdQ.webm",
+    "format": "pressed_key_lights"
+  },
+  "musicalSpec": {
+    "keySignature": "C major",
+    "timeSignature": "4/4",
+    "bpm": 123,
+    "totalMeasures": 94,
+    "noteCount": 1180,
+    "restCount": 915,
+    "range": "F#1-G#6",
+    "leftHandUniquePitches": 12,
+    "rightHandUniquePitches": 21,
+    "plannedClips": [
+      {
+        "id": "acg-11-love-options-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "acg-11-love-options-highlight",
+        "title": "核心段落（第 25–40 小节）",
+        "startMeasure": 25,
+        "endMeasure": 40
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "dawn",
+      "motif": "horizon"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

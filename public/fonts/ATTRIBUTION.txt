@@ -1,0 +1,16 @@
+Local Bundled Fonts Attribution
+===============================
+
+1. Bravura (Bravura.woff2)
+   - Designer / Copyright: Steinberg Media Technologies GmbH (Daniel Spreadbury)
+   - Standard: SMuFL (Standard Music Font Layout)
+   - License: SIL Open Font License 1.1 (see LICENSE-OFL-1.1.txt)
+   - Source: Bundled via local npm package `vexflow` (v5.x)
+
+2. Academico (Academico-Regular.woff2, Academico-Bold.woff2)
+   - Designer / Copyright: Steinberg Media Technologies GmbH (derived from Century Schoolbook / URW)
+   - License: SIL Open Font License 1.1 (see LICENSE-OFL-1.1.txt)
+   - Source: Bundled via local npm package `vexflow` (v5.x)
+
+3. UI CJK & Sans-serif Fallback
+   - Uses operating-system native CJK fonts (`PingFang SC`, `Microsoft YaHei`, `Noto Sans CJK SC`, system sans-serif) with zero remote webfont CDN dependencies so both macOS and Windows desktop/offline builds work with zero network access.

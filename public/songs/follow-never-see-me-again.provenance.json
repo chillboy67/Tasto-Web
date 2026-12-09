@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "follow-never-see-me-again",
+  "title": "Never See Me Again",
+  "artist": "Kanye West",
+  "candidateListRef": "音乐文件夹跟练工程：Never See Me Again 钢琴跟练",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/follow-never-see-me-again.acceptance.md",
+  "scoreFile": "songs/scores/follow-never-see-me-again.score.json",
+  "rights": {
+    "sourceChannel": "follow_project_events",
+    "basis": "来自工作区钢琴跟练工程配置已核验逐音事件。",
+    "sourceFile": "Never See Me Again 钢琴跟练/工程配置/events.json",
+    "format": "follow_events_json"
+  },
+  "musicalSpec": {
+    "keySignature": "F# major",
+    "timeSignature": "4/4",
+    "bpm": 178,
+    "totalMeasures": 16,
+    "noteCount": 276,
+    "restCount": 32,
+    "range": "Eb1–Ab6",
+    "leftHandUniquePitches": 18,
+    "rightHandUniquePitches": 18,
+    "plannedClips": [
+      {
+        "id": "follow-never-see-me-again-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "follow-never-see-me-again-highlight",
+        "title": "核心段落（第 5–16 小节）",
+        "startMeasure": 5,
+        "endMeasure": 16
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "amber",
+      "motif": "horizon"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

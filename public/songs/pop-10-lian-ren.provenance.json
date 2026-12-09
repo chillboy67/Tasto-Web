@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "pop-10-lian-ren",
+  "title": "恋人",
+  "artist": "李荣浩",
+  "candidateListRef": "热门歌曲清单.md #10",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/pop-10-lian-ren.acceptance.md",
+  "scoreFile": "songs/scores/pop-10-lian-ren.score.json",
+  "rights": {
+    "sourceChannel": "authorized_project_download",
+    "basis": "由项目方通过正规渠道下载并置入工作区 scores/01-10_华语流行/10_恋人_李荣浩/eop_18856.eopm，经用户确认直接用于本模拟器内置曲库。",
+    "sourceFile": "scores/01-10_华语流行/10_恋人_李荣浩/eop_18856.eopm",
+    "format": "eopm"
+  },
+  "musicalSpec": {
+    "keySignature": "C major",
+    "timeSignature": "4/4",
+    "bpm": 70,
+    "totalMeasures": 76,
+    "noteCount": 1036,
+    "restCount": 101,
+    "range": "D2-C6",
+    "leftHandUniquePitches": 10,
+    "rightHandUniquePitches": 14,
+    "plannedClips": [
+      {
+        "id": "pop-10-lian-ren-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "pop-10-lian-ren-highlight",
+        "title": "核心段落（第 26–41 小节）",
+        "startMeasure": 26,
+        "endMeasure": 41
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "warm",
+      "motif": "bokeh"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

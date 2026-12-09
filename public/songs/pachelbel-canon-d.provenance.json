@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "pachelbel-canon-d",
+  "title": "卡农（D 大调钢琴独奏版）",
+  "originalTitle": "Canon and Gigue in D major, PWC 37 / T. 337 — I. Canon (Project Original Piano Arrangement)",
+  "catalogNumber": "PWC 37 / T. 337",
+  "composer": "Johann Pachelbel",
+  "composerLifespan": "1653-1706",
+  "compositionYear": 1680,
+  "candidateListRef": "热门歌曲清单.md #25（网易云古典榜 2026-12-03 期第 1）",
+  "contentStatus": "published",
+  "acceptanceRecordFile": "songs/pachelbel-canon-d.acceptance.md",
+  "rights": {
+    "composition": {
+      "status": "public_domain",
+      "basis": "作曲家 Johann Pachelbel 于 1706 年逝世，距今逾 320 年，原作在全球主要法域均已进入公有领域。"
+    },
+    "referenceEdition": {
+      "name": "Denkmäler der Tonkunst in Bayern (DTB), Jahrgang II, Band 1 (1901), ed. Max Seiffert",
+      "editorLifespan": "1868-1948",
+      "publicationYear": 1901,
+      "status": "public_domain",
+      "basis": "1901 年出版、编者 Max Seiffert 于 1948 年逝世（逾 75 年），原三小提琴与通奏低音历史全集底本在主要法域已进入公有领域。"
+    },
+    "arrangement": {
+      "status": "original",
+      "author": "Piano Simulator Project",
+      "license": "Project Original Urtext-Derived Piano Arrangement（本项目依据公版原典低音固定音型与卡农声部独立编配的钢琴独奏版，无第三方改编版权负担）"
+    },
+    "encodingAndDistribution": {
+      "strategy": "以 DTB 1901 公版原典 8 音低音固定进行（D–A–B–F♯–G–D–G–A）及原典卡农主题发展为依据，由本项目独立编写 24 小节规范 ScoreModel JSON，严禁复制工作区缺少分发许可的第三方 MIDI/PDF/EOP 文件。",
+      "playbackDefaults": "64 BPM 为练习基准速度，左右手力度按旋律主次区分（右手 70–88，左手 58–72）。",
+      "excludedWorkspaceFiles": [
+        "scores/25-30_古典与纯音乐/25_卡农_帕赫贝尔/25_卡农_中级_帕赫贝尔.mid",
+        "scores/25-30_古典与纯音乐/25_卡农_帕赫贝尔/25_卡农_中级_帕赫贝尔.pdf",
+        "scores/25-30_古典与纯音乐/25_卡农_帕赫贝尔/25_卡农_高级_帕赫贝尔.mid",
+        "scores/25-30_古典与纯音乐/25_卡农_帕赫贝尔/25_卡农_高级_帕赫贝尔.pdf",
+        "scores/25-30_古典与纯音乐/25_卡农_帕赫贝尔/eop_7438.eopm"
+      ],
+      "exclusionReason": "工作区参考文件缺少可核验的编配者署名与再分发许可声明，按《开发文档》第 11.1 条不得作为发布谱源。"
+    }
+  },
+  "musicalSpec": {
+    "keySignature": "D major",
+    "timeSignature": "4/4",
+    "totalMeasures": 24,
+    "noteCount": 337,
+    "restCount": 2,
+    "range": "D2-B5",
+    "leftHandUniquePitches": 10,
+    "rightHandUniquePitches": 14,
+    "plannedClips": [
+      {
+        "id": "canon-main-theme",
+        "title": "经典主旋律段（第 3–10 小节）",
+        "startMeasure": 3,
+        "endMeasure": 10
+      },
+      {
+        "id": "canon-flowing-variation",
+        "title": "十六分音符与附点变奏段（第 11–18 小节）",
+        "startMeasure": 11,
+        "endMeasure": 18
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "amber",
+      "motif": "horizon"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "splitHandKeymapChecked": true,
+    "vexflowCompleteChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-08"
+}

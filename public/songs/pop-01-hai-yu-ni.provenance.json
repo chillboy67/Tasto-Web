@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "pop-01-hai-yu-ni",
+  "title": "海屿你",
+  "artist": "马也_Crabbit",
+  "candidateListRef": "热门歌曲清单.md #1",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/pop-01-hai-yu-ni.acceptance.md",
+  "scoreFile": "songs/scores/pop-01-hai-yu-ni.score.json",
+  "rights": {
+    "sourceChannel": "authorized_project_download",
+    "basis": "由项目方通过正规渠道下载并置入工作区 scores/01-10_华语流行/01_海屿你_马也_Crabbit/eop_19567.eopm，经用户确认直接用于本模拟器内置曲库。",
+    "sourceFile": "scores/01-10_华语流行/01_海屿你_马也_Crabbit/eop_19567.eopm",
+    "format": "eopm"
+  },
+  "musicalSpec": {
+    "keySignature": "C major",
+    "timeSignature": "4/4",
+    "bpm": 75,
+    "totalMeasures": 59,
+    "noteCount": 881,
+    "restCount": 3,
+    "range": "E2-G6",
+    "leftHandUniquePitches": 18,
+    "rightHandUniquePitches": 17,
+    "plannedClips": [
+      {
+        "id": "pop-01-hai-yu-ni-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "pop-01-hai-yu-ni-highlight",
+        "title": "核心段落（第 20–35 小节）",
+        "startMeasure": 20,
+        "endMeasure": 35
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "night",
+      "motif": "stars"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

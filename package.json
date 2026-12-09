@@ -1,0 +1,48 @@
+{
+  "name": "piano-simulator",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Tasto —— 离线优先的桌面钢琴弹奏与双谱跟练软件",
+  "author": "Tasto Contributors",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/build-score-catalog.mjs && tsc -b && vite build && node scripts/generate-offline-manifest.mjs",
+    "scores:catalog": "node scripts/build-score-catalog.mjs",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "npm run typecheck && npm run lint && npm run test",
+    "desktop:start": "npm run build && electron .",
+    "desktop:verify": "npm run build && PIANO_VERIFY_E2E=1 electron .",
+    "desktop:pack:mac": "npm run build && electron-builder --mac --dir --config electron-builder.yml -c.electronDist=node_modules/electron/dist && ditto -c -k --sequesterRsrc --keepParent release/mac-arm64/Tasto.app release/Tasto-1.0.0-arm64-mac.zip",
+    "desktop:pack:mac:dir": "npm run build && electron-builder --mac --dir --config electron-builder.yml -c.electronDist=node_modules/electron/dist",
+    "desktop:pack:win": "npm run build && electron-builder --win --config electron-builder.yml"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "vexflow": "^5.11.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^41.0.3",
+    "electron-builder": "^26.18.0",
+    "eslint": "^9.22.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.19",
+    "globals": "^16.0.0",
+    "typescript": "^5.8.2",
+    "typescript-eslint": "^8.26.1",
+    "vite": "^6.2.1",
+    "vitest": "^3.0.8"
+  }
+}

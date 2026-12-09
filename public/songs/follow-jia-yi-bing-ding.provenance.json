@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "follow-jia-yi-bing-ding",
+  "title": "甲乙丙丁",
+  "artist": "张洪量 / 何洁",
+  "candidateListRef": "音乐文件夹跟练工程：甲乙丙丁 钢琴跟练",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/follow-jia-yi-bing-ding.acceptance.md",
+  "scoreFile": "songs/scores/follow-jia-yi-bing-ding.score.json",
+  "rights": {
+    "sourceChannel": "follow_project_events",
+    "basis": "来自工作区钢琴跟练工程「完整副歌」已核验逐音事件。",
+    "sourceFile": "甲乙丙丁 钢琴跟练/完整副歌/events.json",
+    "format": "follow_events_json"
+  },
+  "musicalSpec": {
+    "keySignature": "F major",
+    "timeSignature": "4/4",
+    "bpm": 65,
+    "totalMeasures": 8,
+    "noteCount": 164,
+    "restCount": 13,
+    "range": "F2–F6",
+    "leftHandUniquePitches": 20,
+    "rightHandUniquePitches": 13,
+    "plannedClips": [
+      {
+        "id": "follow-jia-yi-bing-ding-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "follow-jia-yi-bing-ding-highlight",
+        "title": "核心段落（第 2–8 小节）",
+        "startMeasure": 2,
+        "endMeasure": 8
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "warm",
+      "motif": "bokeh"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

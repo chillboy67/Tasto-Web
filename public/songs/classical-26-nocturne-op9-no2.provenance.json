@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "classical-26-nocturne-op9-no2",
+  "title": "夜曲 Op.9 No.2",
+  "originalTitle": "Nocturne in E-flat major, Op. 9, No. 2",
+  "artist": "Frédéric Chopin（肖邦）",
+  "candidateListRef": "热门歌曲清单.md #26",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/classical-26-nocturne-op9-no2.acceptance.md",
+  "scoreFile": "songs/scores/classical-26-nocturne-op9-no2.score.json",
+  "rights": {
+    "sourceChannel": "authorized_project_download",
+    "basis": "由项目方通过正规渠道下载并置入工作区 scores/25-30_古典与纯音乐/26_夜曲_Op9_No2_肖邦/26_夜曲_Op9_No2_肖邦.mid，经用户确认直接用于本模拟器内置曲库。",
+    "sourceFile": "scores/25-30_古典与纯音乐/26_夜曲_Op9_No2_肖邦/26_夜曲_Op9_No2_肖邦.mid",
+    "format": "mid"
+  },
+  "musicalSpec": {
+    "keySignature": "Eb major",
+    "timeSignature": "12/8",
+    "bpm": 56,
+    "totalMeasures": 40,
+    "noteCount": 1301,
+    "restCount": 324,
+    "range": "G♯1-D♯7",
+    "leftHandUniquePitches": 35,
+    "rightHandUniquePitches": 34,
+    "plannedClips": [
+      {
+        "id": "classical-26-nocturne-op9-no2-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "classical-26-nocturne-op9-no2-highlight",
+        "title": "核心段落（第 14–29 小节）",
+        "startMeasure": 14,
+        "endMeasure": 29
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "amber",
+      "motif": "horizon"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

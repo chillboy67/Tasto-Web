@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "follow-truth-that-you-leave",
+  "title": "The Truth That You Leave",
+  "artist": "Pianoboy高至豪",
+  "candidateListRef": "音乐文件夹跟练工程：The Truth That You Leave 钢琴跟练",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/follow-truth-that-you-leave.acceptance.md",
+  "scoreFile": "songs/scores/follow-truth-that-you-leave.score.json",
+  "rights": {
+    "sourceChannel": "follow_project_events",
+    "basis": "来自工作区钢琴跟练工程配置 events.json 的已核验逐音事件。",
+    "sourceFile": "The Truth That You Leave 钢琴跟练/工程配置/events.json",
+    "format": "follow_events_json"
+  },
+  "musicalSpec": {
+    "keySignature": "Bb major",
+    "timeSignature": "4/4",
+    "bpm": 130,
+    "totalMeasures": 15,
+    "noteCount": 239,
+    "restCount": 54,
+    "range": "D2–Bb5",
+    "leftHandUniquePitches": 20,
+    "rightHandUniquePitches": 14,
+    "plannedClips": [
+      {
+        "id": "follow-truth-that-you-leave-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "follow-truth-that-you-leave-highlight",
+        "title": "核心段落（第 5–15 小节）",
+        "startMeasure": 5,
+        "endMeasure": 15
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "rain",
+      "motif": "rain"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

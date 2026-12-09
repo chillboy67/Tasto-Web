@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "pop-07-yi-yan-wan-nian",
+  "title": "一眼万年",
+  "artist": "林俊杰",
+  "candidateListRef": "热门歌曲清单.md #7",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/pop-07-yi-yan-wan-nian.acceptance.md",
+  "scoreFile": "songs/scores/pop-07-yi-yan-wan-nian.score.json",
+  "rights": {
+    "sourceChannel": "authorized_project_download",
+    "basis": "由项目方通过正规渠道下载并置入工作区 scores/01-10_华语流行/07_一眼万年_林俊杰/eop_1815.eopm，经用户确认直接用于本模拟器内置曲库。",
+    "sourceFile": "scores/01-10_华语流行/07_一眼万年_林俊杰/eop_1815.eopm",
+    "format": "eopm"
+  },
+  "musicalSpec": {
+    "keySignature": "C major",
+    "timeSignature": "4/4",
+    "bpm": 64,
+    "totalMeasures": 46,
+    "noteCount": 1042,
+    "restCount": 75,
+    "range": "F1-G6",
+    "leftHandUniquePitches": 33,
+    "rightHandUniquePitches": 31,
+    "plannedClips": [
+      {
+        "id": "pop-07-yi-yan-wan-nian-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "pop-07-yi-yan-wan-nian-highlight",
+        "title": "核心段落（第 16–31 小节）",
+        "startMeasure": 16,
+        "endMeasure": 31
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "ink",
+      "motif": "mist"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "classical-27-clair-de-lune",
+  "title": "Clair de lune（月光）",
+  "originalTitle": "Suite bergamasque, L. 75 — III. Clair de lune",
+  "artist": "Claude Debussy（德彪西）",
+  "candidateListRef": "热门歌曲清单.md #27",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/classical-27-clair-de-lune.acceptance.md",
+  "scoreFile": "songs/scores/classical-27-clair-de-lune.score.json",
+  "rights": {
+    "sourceChannel": "authorized_project_download",
+    "basis": "由项目方通过正规渠道下载并置入工作区 scores/25-30_古典与纯音乐/27_Clair_de_lune_德彪西/27_Clair_de_lune_德彪西.mid，经用户确认直接用于本模拟器内置曲库。",
+    "sourceFile": "scores/25-30_古典与纯音乐/27_Clair_de_lune_德彪西/27_Clair_de_lune_德彪西.mid",
+    "format": "mid"
+  },
+  "musicalSpec": {
+    "keySignature": "Db major",
+    "timeSignature": "9/8",
+    "bpm": 80,
+    "totalMeasures": 71,
+    "noteCount": 1497,
+    "restCount": 227,
+    "range": "D♯1-C♯7",
+    "leftHandUniquePitches": 46,
+    "rightHandUniquePitches": 36,
+    "plannedClips": [
+      {
+        "id": "classical-27-clair-de-lune-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "classical-27-clair-de-lune-highlight",
+        "title": "核心段落（第 24–39 小节）",
+        "startMeasure": 24,
+        "endMeasure": 39
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "winter",
+      "motif": "snow"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

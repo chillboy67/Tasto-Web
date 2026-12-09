@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "pop-02-wo-bu-nan-guo",
+  "title": "我不难过",
+  "artist": "孙燕姿",
+  "candidateListRef": "热门歌曲清单.md #2",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/pop-02-wo-bu-nan-guo.acceptance.md",
+  "scoreFile": "songs/scores/pop-02-wo-bu-nan-guo.score.json",
+  "rights": {
+    "sourceChannel": "authorized_project_download",
+    "basis": "由项目方通过正规渠道下载并置入工作区 scores/01-10_华语流行/02_我不难过_孙燕姿/eop_2602.eopm，经用户确认直接用于本模拟器内置曲库。",
+    "sourceFile": "scores/01-10_华语流行/02_我不难过_孙燕姿/eop_2602.eopm",
+    "format": "eopm"
+  },
+  "musicalSpec": {
+    "keySignature": "C major",
+    "timeSignature": "4/4",
+    "bpm": 64,
+    "totalMeasures": 57,
+    "noteCount": 990,
+    "restCount": 160,
+    "range": "A1-E6",
+    "leftHandUniquePitches": 27,
+    "rightHandUniquePitches": 24,
+    "plannedClips": [
+      {
+        "id": "pop-02-wo-bu-nan-guo-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "pop-02-wo-bu-nan-guo-highlight",
+        "title": "核心段落（第 19–34 小节）",
+        "startMeasure": 19,
+        "endMeasure": 34
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "rain",
+      "motif": "rain"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

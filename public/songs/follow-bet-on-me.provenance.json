@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "follow-bet-on-me",
+  "title": "Bet On Me",
+  "artist": "Walk Off the Earth / D Smoke",
+  "candidateListRef": "音乐文件夹跟练工程：Bet On Me 钢琴跟练",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/follow-bet-on-me.acceptance.md",
+  "scoreFile": "songs/scores/follow-bet-on-me.score.json",
+  "rights": {
+    "sourceChannel": "follow_project_full_score",
+    "basis": "按人人钢琴 EOP-19086 公开双手简谱（3 页）与五线谱（4 页）逐小节转写第 1–37 小节完整双手谱。",
+    "sourceFile": "Bet On Me 钢琴跟练/素材/w-b-1.png",
+    "format": "staff_transcription"
+  },
+  "musicalSpec": {
+    "keySignature": "B major",
+    "timeSignature": "4/4",
+    "bpm": 76,
+    "totalMeasures": 37,
+    "noteCount": 735,
+    "restCount": 7,
+    "range": "E2–D#6",
+    "leftHandUniquePitches": 13,
+    "rightHandUniquePitches": 13,
+    "plannedClips": [
+      {
+        "id": "follow-bet-on-me-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "follow-bet-on-me-highlight",
+        "title": "核心段落（第 14–21 小节）",
+        "startMeasure": 14,
+        "endMeasure": 21
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "dawn",
+      "motif": "horizon"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-10"
+}

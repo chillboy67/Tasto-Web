@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "follow-fuer-elise",
+  "title": "致爱丽丝",
+  "artist": "Ludwig van Beethoven（贝多芬）",
+  "candidateListRef": "音乐文件夹跟练工程：致爱丽丝 钢琴跟练",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/follow-fuer-elise.acceptance.md",
+  "scoreFile": "songs/scores/follow-fuer-elise.score.json",
+  "rights": {
+    "sourceChannel": "follow_project_events",
+    "basis": "来自工作区钢琴跟练工程配置已核验逐音事件。",
+    "sourceFile": "致爱丽丝 钢琴跟练/工程配置/events.json",
+    "format": "follow_events_json"
+  },
+  "musicalSpec": {
+    "keySignature": "A minor",
+    "timeSignature": "3/8",
+    "bpm": 144,
+    "totalMeasures": 61,
+    "noteCount": 200,
+    "restCount": 83,
+    "range": "E2–E6",
+    "leftHandUniquePitches": 13,
+    "rightHandUniquePitches": 13,
+    "plannedClips": [
+      {
+        "id": "follow-fuer-elise-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "follow-fuer-elise-highlight",
+        "title": "核心段落（第 20–35 小节）",
+        "startMeasure": 20,
+        "endMeasure": 35
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "minimal",
+      "motif": "none"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

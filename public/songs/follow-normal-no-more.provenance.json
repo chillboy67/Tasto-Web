@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "follow-normal-no-more",
+  "title": "Normal No More",
+  "artist": "TYSM",
+  "candidateListRef": "音乐文件夹跟练工程：Normal No More 钢琴跟练",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/follow-normal-no-more.acceptance.md",
+  "scoreFile": "songs/scores/follow-normal-no-more.score.json",
+  "rights": {
+    "sourceChannel": "follow_project_events",
+    "basis": "来自工作区钢琴跟练工程配置已核验逐音事件。",
+    "sourceFile": "Normal No More 钢琴跟练/工程配置/events.json",
+    "format": "follow_events_json"
+  },
+  "musicalSpec": {
+    "keySignature": "G major",
+    "timeSignature": "4/4",
+    "bpm": 95,
+    "totalMeasures": 12,
+    "noteCount": 175,
+    "restCount": 3,
+    "range": "B2–D5",
+    "leftHandUniquePitches": 4,
+    "rightHandUniquePitches": 8,
+    "plannedClips": [
+      {
+        "id": "follow-normal-no-more-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "follow-normal-no-more-highlight",
+        "title": "核心段落（第 4–12 小节）",
+        "startMeasure": 4,
+        "endMeasure": 12
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "velvet",
+      "motif": "velvet"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "classical-28-turkish-march",
+  "title": "土耳其进行曲",
+  "originalTitle": "Piano Sonata No. 11 in A major, K. 331 — III. Alla Turca",
+  "artist": "Wolfgang Amadeus Mozart（莫扎特）",
+  "candidateListRef": "热门歌曲清单.md #28",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/classical-28-turkish-march.acceptance.md",
+  "scoreFile": "songs/scores/classical-28-turkish-march.score.json",
+  "rights": {
+    "sourceChannel": "authorized_project_download",
+    "basis": "由项目方通过正规渠道下载并置入工作区 scores/25-30_古典与纯音乐/28_土耳其进行曲_莫扎特/28_土耳其进行曲_莫扎特.mid，经用户确认直接用于本模拟器内置曲库。",
+    "sourceFile": "scores/25-30_古典与纯音乐/28_土耳其进行曲_莫扎特/28_土耳其进行曲_莫扎特.mid",
+    "format": "mid"
+  },
+  "musicalSpec": {
+    "keySignature": "A minor",
+    "timeSignature": "2/4",
+    "bpm": 116,
+    "totalMeasures": 223,
+    "noteCount": 2523,
+    "restCount": 504,
+    "range": "A2-E6",
+    "leftHandUniquePitches": 19,
+    "rightHandUniquePitches": 22,
+    "plannedClips": [
+      {
+        "id": "classical-28-turkish-march-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "classical-28-turkish-march-highlight",
+        "title": "核心段落（第 78–93 小节）",
+        "startMeasure": 78,
+        "endMeasure": 93
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "velvet",
+      "motif": "velvet"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

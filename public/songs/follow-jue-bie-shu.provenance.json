@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "follow-jue-bie-shu",
+  "title": "诀别书",
+  "artist": "张敬轩",
+  "candidateListRef": "音乐文件夹跟练工程：诀别书 钢琴跟练",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/follow-jue-bie-shu.acceptance.md",
+  "scoreFile": "songs/scores/follow-jue-bie-shu.score.json",
+  "rights": {
+    "sourceChannel": "follow_project_events",
+    "basis": "来自工作区钢琴跟练工程最终逐音事件。",
+    "sourceFile": "诀别书 钢琴跟练/工程配置/events-final-m8-c6-d6-a3-m4-split-score-20261201.json",
+    "format": "follow_events_json"
+  },
+  "musicalSpec": {
+    "keySignature": "F major",
+    "timeSignature": "4/4",
+    "bpm": 78.9,
+    "totalMeasures": 8,
+    "noteCount": 101,
+    "restCount": 17,
+    "range": "C3–D6",
+    "leftHandUniquePitches": 11,
+    "rightHandUniquePitches": 10,
+    "plannedClips": [
+      {
+        "id": "follow-jue-bie-shu-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "follow-jue-bie-shu-highlight",
+        "title": "核心段落（第 2–8 小节）",
+        "startMeasure": 2,
+        "endMeasure": 8
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "ink",
+      "motif": "mist"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

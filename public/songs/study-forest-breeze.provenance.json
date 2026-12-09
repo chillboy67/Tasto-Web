@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "study-forest-breeze",
+  "title": "林间微风",
+  "collectionRef": "songs/original-studies.provenance.json",
+  "acceptanceRecordFile": "songs/study-forest-breeze.acceptance.md",
+  "contentStatus": "published",
+  "rights": {
+    "composition": {
+      "status": "original",
+      "author": "Piano Simulator Project",
+      "license": "Project Original Content（本项目原创练习小品，允许随本应用分发，无第三方版权负担）"
+    }
+  },
+  "musicalSpec": {
+    "keySignature": "F major",
+    "timeSignature": "6/8",
+    "bpm": 92,
+    "totalMeasures": 4,
+    "range": "F2–F5",
+    "plannedClips": [
+      {
+        "id": "study-forest-breeze-opening",
+        "title": "轻盈摇曳（第 1–2 小节）",
+        "startMeasure": 1,
+        "endMeasure": 2
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "forest",
+      "motif": "bokeh"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "splitHandKeymapChecked": true,
+    "vexflowCompleteChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-08"
+}

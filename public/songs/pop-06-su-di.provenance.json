@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "pop-06-su-di",
+  "title": "天龙八部之宿敌",
+  "artist": "许嵩",
+  "candidateListRef": "热门歌曲清单.md #6",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/pop-06-su-di.acceptance.md",
+  "scoreFile": "songs/scores/pop-06-su-di.score.json",
+  "rights": {
+    "sourceChannel": "authorized_project_download",
+    "basis": "由项目方通过正规渠道下载并置入工作区 scores/01-10_华语流行/06_天龙八部之宿敌_许嵩/eop_12264.eopm，经用户确认直接用于本模拟器内置曲库。",
+    "sourceFile": "scores/01-10_华语流行/06_天龙八部之宿敌_许嵩/eop_12264.eopm",
+    "format": "eopm"
+  },
+  "musicalSpec": {
+    "keySignature": "C major",
+    "timeSignature": "4/4",
+    "bpm": 96,
+    "totalMeasures": 32,
+    "noteCount": 259,
+    "restCount": 19,
+    "range": "D2-A5",
+    "leftHandUniquePitches": 18,
+    "rightHandUniquePitches": 8,
+    "plannedClips": [
+      {
+        "id": "pop-06-su-di-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "pop-06-su-di-highlight",
+        "title": "核心段落（第 11–26 小节）",
+        "startMeasure": 11,
+        "endMeasure": 26
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "ink",
+      "motif": "mist"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

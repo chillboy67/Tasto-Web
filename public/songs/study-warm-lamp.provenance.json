@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "study-warm-lamp",
+  "title": "暖灯民谣",
+  "collectionRef": "songs/original-studies.provenance.json",
+  "acceptanceRecordFile": "songs/study-warm-lamp.acceptance.md",
+  "contentStatus": "published",
+  "rights": {
+    "composition": {
+      "status": "original",
+      "author": "Piano Simulator Project",
+      "license": "Project Original Content（本项目原创练习小品，允许随本应用分发，无第三方版权负担）"
+    }
+  },
+  "musicalSpec": {
+    "keySignature": "G major",
+    "timeSignature": "4/4",
+    "bpm": 84,
+    "totalMeasures": 4,
+    "range": "E2–G5",
+    "plannedClips": [
+      {
+        "id": "study-warm-lamp-opening",
+        "title": "温暖主旋律（第 1–2 小节）",
+        "startMeasure": 1,
+        "endMeasure": 2
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "warm",
+      "motif": "bokeh"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "splitHandKeymapChecked": true,
+    "vexflowCompleteChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-08"
+}

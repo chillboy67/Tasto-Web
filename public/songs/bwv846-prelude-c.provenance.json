@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "bwv846-prelude-c",
+  "title": "十二平均律 C 大调前奏曲",
+  "originalTitle": "Das Wohltemperierte Klavier, Book I — Prelude No. 1 in C major",
+  "catalogNumber": "BWV 846",
+  "composer": "Johann Sebastian Bach",
+  "composerLifespan": "1685-1750",
+  "compositionYear": 1722,
+  "candidateListRef": "热门歌曲清单.md #30（网易云古典榜 2026-12-03 期第 23）",
+  "contentStatus": "published",
+  "acceptanceRecordFile": "songs/bwv846-prelude-c.acceptance.md",
+  "rights": {
+    "composition": {
+      "status": "public_domain",
+      "basis": "作曲家 Johann Sebastian Bach 于 1750 年逝世，距今超过 270 年，原曲在全球主要法域均属于公有领域。"
+    },
+    "referenceEdition": {
+      "name": "Bach-Gesellschaft Ausgabe (BGA), Band 14 (1866), ed. Franz Kroll",
+      "editorLifespan": "1820-1877",
+      "publicationYear": 1866,
+      "status": "public_domain",
+      "basis": "1866 年出版、编者 Franz Kroll 于 1877 年逝世，该历史全集版在主要法域均已进入公有领域；35 小节原典结构（不含 1801 年后 Schwencke 增补的第 22b 小节）。"
+    },
+    "encodingAndDistribution": {
+      "strategy": "参照 Mutopia 公版谱编制 ScoreModel，并与标注 BGA 第 14 卷为底本的 Humdrum 编码逐小节交叉核对。",
+      "encodingReference": "https://github.com/MutopiaProject/MutopiaProject/blob/master/ftp/BachJS/BWV846/wtk1-prelude1/wtk1-prelude1.ly",
+      "verificationReference": "https://github.com/humdrum-tools/bach-wtc/blob/main/kern/wtc1p01.krn",
+      "playbackDefaults": "72 BPM 为练习速度，力度 76 为统一试听值。",
+      "excludedWorkspaceFiles": [
+        "scores/25-30_古典与纯音乐/30_十二平均律C大调前奏曲_BWV846_巴赫/30_十二平均律C大调前奏曲_BWV846_巴赫.mid",
+        "scores/25-30_古典与纯音乐/30_十二平均律C大调前奏曲_BWV846_巴赫/30_十二平均律C大调前奏曲_BWV846_巴赫.pdf",
+        "scores/25-30_古典与纯音乐/30_十二平均律C大调前奏曲_BWV846_巴赫/EOP389/"
+      ],
+      "exclusionReason": "上述工作区参考文件缺少可核验的制作者署名与分发许可证声明，按开发文档第 11.1 条不得直接作为发布谱源。"
+    }
+  },
+  "musicalSpec": {
+    "keySignature": "C major",
+    "timeSignature": "4/4",
+    "totalMeasures": 35,
+    "range": "C2-A5",
+    "plannedClips": [
+      {
+        "id": "opening-8-bars",
+        "title": "开篇经典段落（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "minimal",
+      "motif": "none"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-06"
+}

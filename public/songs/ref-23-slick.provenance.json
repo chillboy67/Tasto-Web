@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "ref-23-slick",
+  "title": "SLICK",
+  "artist": "Victony",
+  "candidateListRef": "热门歌曲清单.md #23",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/ref-23-slick.acceptance.md",
+  "scoreFile": "songs/scores/ref-23-slick.score.json",
+  "rights": {
+    "sourceChannel": "authorized_video_score_transcription",
+    "basis": "按 Rita B 公开谱视频可见钢琴织体转写 50 小节完整谱；第 21–28 小节与已核验读谱逐音一致。",
+    "sourceFile": "SLICK — Victony 钢琴跟练/免费资源-20261203/作者公开谱面-4K.webm",
+    "format": "public_staff_video"
+  },
+  "musicalSpec": {
+    "keySignature": "B minor",
+    "timeSignature": "4/4",
+    "bpm": 111,
+    "totalMeasures": 50,
+    "noteCount": 355,
+    "restCount": 84,
+    "range": "E2–A5",
+    "leftHandUniquePitches": 7,
+    "rightHandUniquePitches": 13,
+    "plannedClips": [
+      {
+        "id": "ref-23-slick-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "ref-23-slick-highlight",
+        "title": "核心段落（第 16–31 小节）",
+        "startMeasure": 16,
+        "endMeasure": 31
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "velvet",
+      "motif": "velvet"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

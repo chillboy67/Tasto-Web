@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "ref-24-yu-ai",
+  "title": "雨爱",
+  "artist": "杨丞琳",
+  "candidateListRef": "热门歌曲清单.md #24",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/ref-24-yu-ai.acceptance.md",
+  "scoreFile": "songs/scores/ref-24-yu-ai.score.json",
+  "rights": {
+    "sourceChannel": "authorized_project_download",
+    "basis": "由项目方通过正规渠道下载并置入工作区 scores/21-24_视频参考/24_雨爱_杨丞琳/eop_19921.eopm，经用户确认直接用于本模拟器内置曲库。",
+    "sourceFile": "scores/21-24_视频参考/24_雨爱_杨丞琳/eop_19921.eopm",
+    "format": "eopm"
+  },
+  "musicalSpec": {
+    "keySignature": "C major",
+    "timeSignature": "4/4",
+    "bpm": 80,
+    "totalMeasures": 39,
+    "noteCount": 490,
+    "restCount": 59,
+    "range": "C2-A5",
+    "leftHandUniquePitches": 16,
+    "rightHandUniquePitches": 12,
+    "plannedClips": [
+      {
+        "id": "ref-24-yu-ai-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "ref-24-yu-ai-highlight",
+        "title": "核心段落（第 13–28 小节）",
+        "startMeasure": 13,
+        "endMeasure": 28
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "rain",
+      "motif": "rain"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

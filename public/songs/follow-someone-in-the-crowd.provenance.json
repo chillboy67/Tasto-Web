@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "follow-someone-in-the-crowd",
+  "title": "Someone in the Crowd",
+  "artist": "La La Land Cast",
+  "candidateListRef": "音乐文件夹跟练工程：Someone-in-the-Crowd-钢琴跟练",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/follow-someone-in-the-crowd.acceptance.md",
+  "scoreFile": "songs/scores/follow-someone-in-the-crowd.score.json",
+  "rights": {
+    "sourceChannel": "authorized_video_key_transcription",
+    "basis": "工作区仅有跟练成片，按分体键盘可见下落音符命中线逐帧提取；画面标记 1=Eb、4/4、116.3 BPM。",
+    "sourceFile": "Someone-in-the-Crowd-钢琴跟练/Someone-in-the-Crowd-新版钢琴跟练.mp4",
+    "format": "pressed_key_lights"
+  },
+  "musicalSpec": {
+    "keySignature": "Eb major",
+    "timeSignature": "4/4",
+    "bpm": 116.3,
+    "totalMeasures": 8,
+    "noteCount": 164,
+    "restCount": 78,
+    "range": "Ab1–Bb5",
+    "leftHandUniquePitches": 8,
+    "rightHandUniquePitches": 15,
+    "plannedClips": [
+      {
+        "id": "follow-someone-in-the-crowd-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "follow-someone-in-the-crowd-highlight",
+        "title": "核心段落（第 2–8 小节）",
+        "startMeasure": 2,
+        "endMeasure": 8
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "amber",
+      "motif": "horizon"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}

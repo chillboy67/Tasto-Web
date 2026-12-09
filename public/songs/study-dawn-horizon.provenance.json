@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "study-dawn-horizon",
+  "title": "晨曦渐明",
+  "collectionRef": "songs/original-studies.provenance.json",
+  "acceptanceRecordFile": "songs/study-dawn-horizon.acceptance.md",
+  "contentStatus": "published",
+  "rights": {
+    "composition": {
+      "status": "original",
+      "author": "Piano Simulator Project",
+      "license": "Project Original Content（本项目原创练习小品，允许随本应用分发，无第三方版权负担）"
+    }
+  },
+  "musicalSpec": {
+    "keySignature": "D major",
+    "timeSignature": "4/4",
+    "bpm": 80,
+    "totalMeasures": 4,
+    "range": "G2–F#5",
+    "plannedClips": [
+      {
+        "id": "study-dawn-horizon-opening",
+        "title": "渐强乐句（第 1–2 小节）",
+        "startMeasure": 1,
+        "endMeasure": 2
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "dawn",
+      "motif": "horizon"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "splitHandKeymapChecked": true,
+    "vexflowCompleteChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-08"
+}

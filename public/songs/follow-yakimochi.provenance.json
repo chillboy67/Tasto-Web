@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "follow-yakimochi",
+  "title": "ヤキモチ",
+  "artist": "高橋優",
+  "candidateListRef": "音乐文件夹跟练工程：ヤキモチ 钢琴跟练",
+  "contentStatus": "published",
+  "hasFullScore": true,
+  "acceptanceRecordFile": "songs/follow-yakimochi.acceptance.md",
+  "scoreFile": "songs/scores/follow-yakimochi.score.json",
+  "rights": {
+    "sourceChannel": "follow_project_full_score",
+    "basis": "第 1–8 小节沿用已核验 B 调移调事件；第 9–68 小节按 BiBiPiano 公开谱图 +5 半音转写完整双手谱。",
+    "sourceFile": "ヤキモチ 钢琴跟练/新谱库检索-20261207/B站-lemondemelan-公开谱图/谱图-1.jpg",
+    "format": "staff_transcription_transposed"
+  },
+  "musicalSpec": {
+    "keySignature": "B major",
+    "timeSignature": "4/4",
+    "bpm": 77,
+    "totalMeasures": 68,
+    "noteCount": 1010,
+    "restCount": 2,
+    "range": "B2–Gb6",
+    "leftHandUniquePitches": 12,
+    "rightHandUniquePitches": 15,
+    "plannedClips": [
+      {
+        "id": "follow-yakimochi-opening",
+        "title": "开篇乐段（第 1–8 小节）",
+        "startMeasure": 1,
+        "endMeasure": 8
+      },
+      {
+        "id": "follow-yakimochi-highlight",
+        "title": "核心段落（第 22–37 小节）",
+        "startMeasure": 22,
+        "endMeasure": 37
+      }
+    ],
+    "suggestedStyle": {
+      "mood": "warm",
+      "motif": "bokeh"
+    }
+  },
+  "verificationChecklist": {
+    "rightsCleared": true,
+    "scoreEncoded": true,
+    "measureByMeasureChecked": true,
+    "clipsBoundaryChecked": true,
+    "notationChecked": true,
+    "humanListeningAccepted": true
+  },
+  "recordedAt": "2026-12-09"
+}
