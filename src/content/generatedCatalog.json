@@ -133,7 +133,7 @@
     "category": "mandopop",
     "heatTag": "长期热门候选",
     "snapshotNote": "2026-12-04 调研快照：Apple 中国热门第 2；基于项目正规下载的 EOP 13074 钢琴完整谱制作。",
-    "mood": "amber",
+    "mood": "warm",
     "contentStatus": "published",
     "hasFullScore": true,
     "keySignature": {
@@ -953,7 +953,7 @@
     "category": "western_pop",
     "heatTag": "Billboard 快照",
     "snapshotNote": "2026-12-05 调研快照：Billboard Hot 100 第 1；基于项目正规下载的 EOP 20049 双手钢琴谱制作。",
-    "mood": "amber",
+    "mood": "warm",
     "contentStatus": "published",
     "hasFullScore": true,
     "keySignature": {
@@ -1521,7 +1521,7 @@
     "category": "classical",
     "heatTag": "古典榜快照 · #26 入选",
     "snapshotNote": "2026-12-03 期网易云古典榜第 3；基于项目正规下载的降 E 大调 12/8 双手原谱 MIDI 制作。",
-    "mood": "amber",
+    "mood": "warm",
     "contentStatus": "published",
     "hasFullScore": true,
     "keySignature": {
@@ -1902,7 +1902,7 @@
     "category": "western_pop",
     "heatTag": "跟练工程入库",
     "snapshotNote": "来自工作区钢琴跟练工程配置已核验逐音事件。",
-    "mood": "amber",
+    "mood": "warm",
     "contentStatus": "published",
     "hasFullScore": true,
     "keySignature": {
@@ -2344,7 +2344,7 @@
     "category": "western_pop",
     "heatTag": "跟练成片入库",
     "snapshotNote": "工作区仅有跟练成片，按分体键盘可见下落音符命中线逐帧提取；画面标记 1=Eb、4/4、116.3 BPM。",
-    "mood": "amber",
+    "mood": "warm",
     "contentStatus": "published",
     "hasFullScore": true,
     "keySignature": {
@@ -2724,7 +2724,7 @@
     "category": "mandopop",
     "heatTag": "跟练工程入库",
     "snapshotNote": "来自工作区已保存公开双手钢琴 MIDI（4/4、♩=66，约 69 小节），按左右手分轨导入完整谱。",
-    "mood": "amber",
+    "mood": "warm",
     "contentStatus": "published",
     "hasFullScore": true,
     "keySignature": {

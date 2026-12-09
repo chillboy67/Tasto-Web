@@ -25,7 +25,7 @@
 :root {
   font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Academico Local', sans-serif;
   color-scheme: dark;
-  /* 默认对齐 minimal 主题令牌，运行时由 applyThemeToDocument 实时同步十套曲风主题变量 */
+  /* 默认对齐 minimal 主题令牌，运行时由 applyThemeToDocument 实时同步九套曲风主题变量 */
   --bg-top: #16181C;
   --bg-mid: #212429;
   --bg-bottom: #2E3239;

@@ -232,7 +232,7 @@ async function runVerificationSuite(win, blockedExternalRequests) {
 
       try {
         // 2. 验证离线加载延迟曲谱 JSON
-        const scoreResp = await fetch('./songs/scores/classical-28-turkish-march.score.json');
+        const scoreResp = await fetch('./scores/classical-28-turkish-march.score.json');
         const scoreJson = await scoreResp.json();
         results.lazySongLoaded = scoreResp.ok && Array.isArray(scoreJson.notes) && scoreJson.notes.length > 0;
         results.lazySongNotes = Array.isArray(scoreJson.notes) ? scoreJson.notes.length : 0;

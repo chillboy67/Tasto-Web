@@ -43,7 +43,10 @@ const songSeedSchema = z.looseObject({
   category: z.enum(['classical', 'mandopop', 'jpop_acg', 'western_pop', 'imported']),
   heatTag: z.string().min(1),
   snapshotNote: z.string(),
-  mood: z.enum(['night', 'winter', 'rain', 'ink', 'forest', 'amber', 'warm', 'velvet', 'dawn', 'minimal']),
+  mood: z.preprocess(
+    value => (value === 'amber' ? 'warm' : value),
+    z.enum(['night', 'winter', 'rain', 'ink', 'forest', 'warm', 'velvet', 'dawn', 'minimal']),
+  ),
   contentStatus: z.enum([
     'candidate', 'sourced', 'rights_verified', 'score_verified', 'verified', 'published',
   ]),

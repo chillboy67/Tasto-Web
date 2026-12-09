@@ -59,7 +59,10 @@ const clip = z.strictObject({
 });
 
 const style = z.strictObject({
-  mood: z.enum(['night', 'winter', 'rain', 'ink', 'forest', 'amber', 'warm', 'velvet', 'dawn', 'minimal']),
+  mood: z.preprocess(
+    value => (value === 'amber' ? 'warm' : value),
+    z.enum(['night', 'winter', 'rain', 'ink', 'forest', 'warm', 'velvet', 'dawn', 'minimal']),
+  ),
   motif: z.enum(['none', 'stars', 'rain', 'bokeh', 'horizon', 'snow', 'mist', 'velvet']),
 });
 

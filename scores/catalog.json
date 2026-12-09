@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "ae83e96696e6b3b0",
-  "generatedAt": "2026-12-09T16:34:45.982Z",
+  "catalogVersion": "dda682543bb8d25d",
+  "generatedAt": "2026-12-09T17:23:39.160Z",
   "songCount": 47,
-  "totalBytes": 9025673,
+  "totalBytes": 9025655,
   "songs": [
     {
       "id": "pop-01-hai-yu-ni",
@@ -143,7 +143,7 @@
       "category": "mandopop",
       "heatTag": "长期热门候选",
       "snapshotNote": "2026-12-04 调研快照：Apple 中国热门第 2；基于项目正规下载的 EOP 13074 钢琴完整谱制作。",
-      "mood": "amber",
+      "mood": "warm",
       "contentStatus": "published",
       "hasFullScore": true,
       "keySignature": {
@@ -197,8 +197,8 @@
       "provenanceNote": "来源记录：public/songs/pop-03-qing-tian.provenance.json · 独立验收记录：public/songs/pop-03-qing-tian.acceptance.md。",
       "leftUnique": 18,
       "rightUnique": 15,
-      "sha256": "fe331ca2be3fcae2f80e8468cf6c0a9ae7534aa0753b7c05dc7f512ee7c8e1cd",
-      "bytes": 233665
+      "sha256": "337aeac122f4dd546e3d6ea155a5331075a1faf95d8bf6d1c1d85753fbfcfb6d",
+      "bytes": 233662
     },
     {
       "id": "pop-04-qi-li-xiang",
@@ -989,7 +989,7 @@
       "category": "western_pop",
       "heatTag": "Billboard 快照",
       "snapshotNote": "2026-12-05 调研快照：Billboard Hot 100 第 1；基于项目正规下载的 EOP 20049 双手钢琴谱制作。",
-      "mood": "amber",
+      "mood": "warm",
       "contentStatus": "published",
       "hasFullScore": true,
       "keySignature": {
@@ -1043,8 +1043,8 @@
       "provenanceNote": "来源记录：public/songs/west-16-choosin-texas.provenance.json · 独立验收记录：public/songs/west-16-choosin-texas.acceptance.md。",
       "leftUnique": 10,
       "rightUnique": 13,
-      "sha256": "54a7b7a366fabfb4123bd44020431c847567c03105aff1030a8cad2230af12ed",
-      "bytes": 296724
+      "sha256": "810b707bf6bbfda183b4183f000db85507466a0360d64f2af540c5450061906c",
+      "bytes": 296721
     },
     {
       "id": "west-17-all-i-want-christmas",
@@ -1575,7 +1575,7 @@
       "category": "classical",
       "heatTag": "古典榜快照 · #26 入选",
       "snapshotNote": "2026-12-03 期网易云古典榜第 3；基于项目正规下载的降 E 大调 12/8 双手原谱 MIDI 制作。",
-      "mood": "amber",
+      "mood": "warm",
       "contentStatus": "published",
       "hasFullScore": true,
       "keySignature": {
@@ -1629,8 +1629,8 @@
       "provenanceNote": "来源记录：public/songs/classical-26-nocturne-op9-no2.provenance.json · 独立验收记录：public/songs/classical-26-nocturne-op9-no2.acceptance.md。",
       "leftUnique": 35,
       "rightUnique": 34,
-      "sha256": "6450622bb67c03b6fe66bb8ef9d60c863fe8f1d2bc575796598eaabc28e041ce",
-      "bytes": 372690
+      "sha256": "e5af3a0c2d793c63a2945e35d605f537470ae17516fd255f85e0bd6b618f7e87",
+      "bytes": 372687
     },
     {
       "id": "classical-27-clair-de-lune",
@@ -1968,7 +1968,7 @@
       "category": "western_pop",
       "heatTag": "跟练工程入库",
       "snapshotNote": "来自工作区钢琴跟练工程配置已核验逐音事件。",
-      "mood": "amber",
+      "mood": "warm",
       "contentStatus": "published",
       "hasFullScore": true,
       "keySignature": {
@@ -2022,8 +2022,8 @@
       "provenanceNote": "来源记录：public/songs/follow-never-see-me-again.provenance.json · 独立验收记录：public/songs/follow-never-see-me-again.acceptance.md。",
       "leftUnique": 18,
       "rightUnique": 18,
-      "sha256": "a0adf6647d9357f7853d3ae9718239d57f62da0c24ff55fb60a5535250be7225",
-      "bytes": 77424
+      "sha256": "4849415f1e16aaddc1c820ed07b64caa420280d10b8f57b856ffd4c6a65c919a",
+      "bytes": 77421
     },
     {
       "id": "follow-jue-bie-shu",
@@ -2424,7 +2424,7 @@
       "category": "western_pop",
       "heatTag": "跟练成片入库",
       "snapshotNote": "工作区仅有跟练成片，按分体键盘可见下落音符命中线逐帧提取；画面标记 1=Eb、4/4、116.3 BPM。",
-      "mood": "amber",
+      "mood": "warm",
       "contentStatus": "published",
       "hasFullScore": true,
       "keySignature": {
@@ -2478,8 +2478,8 @@
       "provenanceNote": "来源记录：public/songs/follow-someone-in-the-crowd.provenance.json · 独立验收记录：public/songs/follow-someone-in-the-crowd.acceptance.md。",
       "leftUnique": 8,
       "rightUnique": 15,
-      "sha256": "3e50757410e1d181a53eddfeab71fc237628acf372cd6b105d64ec7b93c17a69",
-      "bytes": 55160
+      "sha256": "152ea51a1a0853d6f30c3c159b72c3c6a40d92d9ee334419c85af965aa2fd7a2",
+      "bytes": 55157
     },
     {
       "id": "follow-always-with-me",
@@ -2816,7 +2816,7 @@
       "category": "mandopop",
       "heatTag": "跟练工程入库",
       "snapshotNote": "来自工作区已保存公开双手钢琴 MIDI（4/4、♩=66，约 69 小节），按左右手分轨导入完整谱。",
-      "mood": "amber",
+      "mood": "warm",
       "contentStatus": "published",
       "hasFullScore": true,
       "keySignature": {
@@ -2870,8 +2870,8 @@
       "provenanceNote": "来源记录：public/songs/follow-dandelion-promise.provenance.json · 独立验收记录：public/songs/follow-dandelion-promise.acceptance.md。",
       "leftUnique": 31,
       "rightUnique": 22,
-      "sha256": "15d365f26afda626dd60536ad30114da7ddac496b602739fc942521aafdb68ee",
-      "bytes": 364243
+      "sha256": "d164f94f4837de763b96f345b7452d4887257a31409c0ceff5a2adbde395d765",
+      "bytes": 364240
     },
     {
       "id": "follow-confession-night",

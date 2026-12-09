@@ -131,6 +131,7 @@ function readThemeMode(value: unknown, fallback: ThemeMode): ThemeMode {
 }
 
 function readThemeMood(value: unknown, fallback: ThemeMood): ThemeMood {
+  if (value === 'amber') return 'warm';
   return isThemeMood(value) ? value : fallback;
 }
 

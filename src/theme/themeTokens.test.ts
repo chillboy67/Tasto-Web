@@ -1,8 +1,11 @@
 import { describe, expect, it } from 'vitest';
+import fs from 'node:fs';
+import path from 'node:path';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { createElement } from 'react';
 import { App } from '@/App';
 import { SONG_CATALOG } from '@/content';
+import { normalizePracticeSettings } from '@/storage';
 import {
   THEME_MOODS,
   THEME_PRESETS,
@@ -20,14 +23,13 @@ import {
 } from './index';
 
 describe('theme tokens', () => {
-  it('defines all ten low-saturation three-stop gradient theme presets', () => {
+  it('defines all nine low-saturation three-stop gradient theme presets', () => {
     const moods: ThemeMood[] = [
       'night',
       'winter',
       'rain',
       'ink',
       'forest',
-      'amber',
       'warm',
       'velvet',
       'dawn',
@@ -50,7 +52,7 @@ describe('theme tokens', () => {
     }
   });
 
-  it('passes WCAG 2.1 text and UI contrast checks across all ten themes', () => {
+  it('passes WCAG 2.1 text and UI contrast checks across all nine themes', () => {
     for (const mood of THEME_MOODS) {
       const preset = THEME_PRESETS[mood];
       const report = auditThemeContrast(preset);
@@ -91,7 +93,8 @@ describe('theme tokens', () => {
     expect(isThemeMood('night')).toBe(true);
     expect(isThemeMood('winter')).toBe(true);
     expect(isThemeMood('ink')).toBe(true);
-    expect(isThemeMood('amber')).toBe(true);
+    expect(isThemeMood('amber')).toBe(false);
+    expect(normalizePracticeSettings({ fixedThemeMood: 'amber' }).fixedThemeMood).toBe('warm');
     expect(isThemeMood('velvet')).toBe(true);
     expect(isThemeMood('minimal')).toBe(true);
     expect(isThemeMood('neon')).toBe(false);
@@ -142,7 +145,7 @@ describe('theme tokens', () => {
     }
   });
 
-  it('renders song library, practice song switcher, ten theme controls, and audio-preserving markers in App', () => {
+  it('renders song library, practice song switcher, nine theme controls, and audio-preserving markers in App', () => {
     const libraryHtml = renderToStaticMarkup(createElement(App));
     expect(libraryHtml).toContain('aria-label="主导航"');
     expect(libraryHtml).toContain('aria-label="曲库"');
@@ -160,5 +163,17 @@ describe('theme tokens', () => {
     const practiceHtml = renderToStaticMarkup(createElement(App, { initialPage: 'practice' }));
     expect(practiceHtml).toContain('aria-label="切换曲目"');
     expect(practiceHtml).toContain('aria-label="曲风主题"');
+  });
+
+  it('keeps .app-header above .app-main in stacking order so header popovers are never occluded', () => {
+    const cssPath = path.resolve(__dirname, '../App.css');
+    const css = fs.readFileSync(cssPath, 'utf8');
+    const headerMatch = css.match(/\.app-header\s*\{[^}]*z-index:\s*(\d+)/);
+    const mainMatch = css.match(/\.app-main,\s*\.song-credits\s*\{[^}]*z-index:\s*(\d+)/);
+    expect(headerMatch).not.toBeNull();
+    expect(mainMatch).not.toBeNull();
+    expect(Number(headerMatch![1])).toBeGreaterThan(Number(mainMatch![1]));
+    expect(css).toMatch(/\.app-header\s*\{[^}]*grid-template-columns:\s*minmax\(0,\s*1fr\)\s+auto\s+minmax\(0,\s*1fr\)/);
+    expect(css).toMatch(/\.app-nav\s*\{[^}]*justify-self:\s*center/);
   });
 });

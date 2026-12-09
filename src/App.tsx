@@ -80,16 +80,71 @@ export function App({
   const themePopoverRef = useRef<HTMLDetailsElement>(null);
 
   useEffect(() => {
-    const handleOutsidePointerDown = (event: PointerEvent) => {
-      const popover = themePopoverRef.current;
-      if (!popover?.open) return;
-      if (event.target instanceof Node && !popover.contains(event.target)) {
-        popover.open = false;
+    const clampPopoverPanel = (popover: HTMLDetailsElement) => {
+      const panel = popover.querySelector<HTMLElement>('.popover-panel');
+      if (!panel) return;
+      if (!popover.open) {
+        panel.style.removeProperty('--popover-shift-x');
+        return;
       }
+      panel.style.setProperty('--popover-shift-x', '0px');
+      const rect = panel.getBoundingClientRect();
+      const pad = 12;
+      const vw = window.innerWidth;
+      let shift = 0;
+      if (rect.left < pad) {
+        shift = pad - rect.left;
+      } else if (rect.right > vw - pad) {
+        shift = vw - pad - rect.right;
+      }
+      panel.style.setProperty('--popover-shift-x', `${Math.round(shift)}px`);
     };
+
+    const handleToggle = (event: Event) => {
+      const target = event.target;
+      if (!(target instanceof HTMLDetailsElement) || !target.classList.contains('control-popover')) {
+        return;
+      }
+      if (target.open) {
+        document.querySelectorAll<HTMLDetailsElement>('details.control-popover[open]').forEach(other => {
+          if (other !== target) {
+            other.open = false;
+          }
+        });
+      }
+      clampPopoverPanel(target);
+    };
+
+    const handleResize = () => {
+      document.querySelectorAll<HTMLDetailsElement>('details.control-popover[open]').forEach(clampPopoverPanel);
+    };
+
+    const handleOutsidePointerDown = (event: PointerEvent) => {
+      const target = event.target;
+      if (!(target instanceof Node)) return;
+      document.querySelectorAll<HTMLDetailsElement>('details.control-popover[open]').forEach(popover => {
+        if (!popover.contains(target)) {
+          popover.open = false;
+        }
+      });
+    };
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape') return;
+      document.querySelectorAll<HTMLDetailsElement>('details.control-popover[open]').forEach(popover => {
+        popover.open = false;
+      });
+    };
+
+    document.addEventListener('toggle', handleToggle, true);
+    window.addEventListener('resize', handleResize);
     document.addEventListener('pointerdown', handleOutsidePointerDown);
+    document.addEventListener('keydown', handleKeyDown);
     return () => {
+      document.removeEventListener('toggle', handleToggle, true);
+      window.removeEventListener('resize', handleResize);
       document.removeEventListener('pointerdown', handleOutsidePointerDown);
+      document.removeEventListener('keydown', handleKeyDown);
     };
   }, []);
 
@@ -442,7 +497,7 @@ export function App({
               data-theme-control="true"
             >
               <div className="theme-popover-head">
-                <span>曲风主题（10 套）</span>
+                <span>曲风主题（{THEME_MOODS.length} 套）</span>
                 <button
                   type="button"
                   className={`theme-auto-btn${isAuto ? '' : ' is-restore'}`}

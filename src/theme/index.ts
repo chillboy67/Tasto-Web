@@ -2,7 +2,7 @@
  * 主题模块入口（ThemeTokens、ThemeResolver、ContrastAudit）
  * 遵循开发文档第 6 节的低饱和三段渐变、邻近色左右手与单纹理克制原则，
  * 结合 Kanagawa / Everforest / Rosé Pine / Nord / 中国传统色 / Nippon Colors / Radix 暗色层级，
- * 提供 10 套面向钢琴曲库情绪的暗色主题令牌（6 套精修 + 4 套扩充）与 WCAG 2.1 对比度审计。
+ * 提供 9 套面向钢琴曲库情绪的暗色主题令牌与 WCAG 2.1 对比度审计。
  */
 
 import { contrastRatio, type ContrastCheckItem } from './contrast';
@@ -15,7 +15,6 @@ export type ThemeMood =
   | 'rain'
   | 'ink'
   | 'forest'
-  | 'amber'
   | 'warm'
   | 'velvet'
   | 'dawn'
@@ -29,7 +28,6 @@ export const THEME_MOODS: readonly ThemeMood[] = [
   'rain',
   'ink',
   'forest',
-  'amber',
   'warm',
   'velvet',
   'dawn',
@@ -304,50 +302,7 @@ export const THEME_PRESETS: Record<ThemeMood, ThemeTokens> = {
     metronomeInk: '#CBDAD0',
     motif: 'bokeh',
   },
-  // 6. 琥珀（新增：灵感来自 Kanagawa 秋叶金与黄昏琴房，适配晴朗流行、怀旧金曲与浪漫爵士）
-  amber: {
-    mood: 'amber',
-    label: '琥珀',
-    genreHint: '黄昏 · 爵士 · 怀旧',
-    backgroundTop: '#231C15',
-    backgroundMid: '#33281E',
-    backgroundBottom: '#453627',
-    surface: '#282018',
-    surfaceMuted: '#34291F',
-    surfaceHover: '#423426',
-    border: '#504030',
-    borderStrong: '#6D5742',
-    textPrimary: '#F7F2EA',
-    textSecondary: '#DDD1C0',
-    textFaint: '#D1C3B0',
-    accent: '#E3C792',
-    accentHover: '#EED6AA',
-    onAccent: '#231B13',
-    accentSoft: '#413426',
-    // 暖陶杏 / 琥珀金（暖黄邻近色）
-    leftHand: '#D4B490',
-    rightHand: '#DFCCA0',
-    leftNote: '#CCAC88',
-    rightNote: '#D8C497',
-    onNote: '#231B14',
-    keyPressed: '#EBD5A5',
-    onKeyPressed: '#211912',
-    gold: '#E8D098',
-    goldSoft: '#443828',
-    correct: '#9AC8A1',
-    wrong: '#E69F95',
-    focusRing: '#ECD5A6',
-    rollTop: '#221B14',
-    rollBottom: '#32271D',
-    rollLine: '#E3C7921A',
-    sheet: '#2C231A',
-    sheetActive: '#392D21',
-    sheetInk: '#F0E9DD',
-    metronomeBg: '#32281E',
-    metronomeInk: '#DFD3C2',
-    motif: 'horizon',
-  },
-  // 7. 暖光（精修：深焙胡桃木与壁炉微光，区别于琥珀的金黄，更偏温暖粉陶）
+  // 6. 暖光（精修：深焙胡桃木与壁炉微光，温暖粉陶）
   warm: {
     mood: 'warm',
     label: '暖光',
@@ -535,7 +490,7 @@ export function resolveTheme(
   fixedMood: ThemeMood,
 ): ThemeTokens {
   const effectiveMood = mode === 'fixed' ? fixedMood : songMood;
-  return THEME_PRESETS[effectiveMood];
+  return THEME_PRESETS[effectiveMood] ?? THEME_PRESETS.warm;
 }
 
 export function selectFixedTheme(mood: ThemeMood): ThemePreference {

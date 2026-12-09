@@ -102,7 +102,7 @@ describe('verification test song provenance', () => {
     expect(raw.rights.referenceEdition.status).toBe('public_domain');
   });
 
-  it('全曲库覆盖全部十套曲风主题，内置曲目均通过谱面时值与全音高键位校验', () => {
+  it('全曲库覆盖全部九套曲风主题，内置曲目均通过谱面时值与全音高键位校验', () => {
     const libraryMoods = new Set(LIBRARY_CATALOG.map(entry => entry.mood));
     expect(libraryMoods).toEqual(new Set(THEME_MOODS));
     expect(getSongCatalogEntry('unknown-song').id).toBe(TEST_SCORE.id);
