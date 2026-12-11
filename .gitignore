@@ -24,6 +24,8 @@ pic/
 *.log
 .vscode/
 .trae/
+__pycache__/
+*.pyc
 
 # 谱面原始素材：仅保留仓库根 scores/ 下已发布的 *.score.json 与 catalog.json。
 # 各子目录是制谱用的原始下载（PDF/MIDI/参考视频等，含未获分发的版权材料），不入库。
